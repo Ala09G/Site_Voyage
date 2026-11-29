@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voyage Explorer — Les trois façons de voyager</title>
+<meta name="description" content="Découvrez le voyage réel, le voyage virtuel et le voyage intellectuel avec des images, un design moderne et un quiz interactif.">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2338bdf8'/%3E%3Cpath d='M25 25 l25 25 l35-35' stroke='%23ffffff' stroke-width='8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#accueil">Voyage<span class="brand-accent">Explorer</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-list">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <nav class="nav" id="nav-list">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#voyages">Les voyages</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="accueil" class="hero reveal">
+  <div class="hero-background"></div>
+  <div class="hero-grid">
+    <div class="hero-text">
+      <span class="badge">Projet informatique &middot; Français</span>
+      <h1>Le monde ne se visite pas seulement.<br>Il se vit.</h1>
+      <p class="hero-lead">Trois façons de voyager : <strong>réellement</strong>, <strong>virtuellement</strong> et <strong>intellectuellement</strong>.</p>
+      <div class="hero-actions">
+        <a href="#voyages" class="btn btn-primary">Découvrir les voyages</a>
+        <a href="#quiz" class="btn btn-outline">Quel voyageur êtes-vous ?</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1600&amp;q=80');"></div>
+      <div class="hero-stat top"><span class="value">3</span><span class="label">types de voyage</span></div>
+      <div class="hero-stat bottom"><span class="value">∞</span><span class="label">destinations de l&#39;esprit</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="voyages" class="section reveal">
+  <div class="container">
+    <header class="section-head">
+      <span class="kicker">Les voyages</span>
+      <h2>Trois façons de découvrir le monde</h2>
+      <p>Chaque voyage ouvre une porte différente : l&#39;un se fait avec les pieds, l&#39;un avec un écran, et l&#39;un avec l&#39;imagination.</p>
+    </header>
+    <div class="features-grid">
+      <article class="card reveal">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Voyage réel : paysage naturel et randonnée" loading="lazy" onerror="this.onerror=null;this.closest('.media').classList.add('media-failed');this.style.display='none';">
+        </div>
+        <div class="body">
+          <span class="tag reel">Réel</span>
+          <h3>Voyage réel</h3>
+          <p>Partez à la découverte de villes, de paysages et de cultures tangibles. Vous marchez, vous sentez, vous partagez et vous ramenez des souvenirs réels.</p>
+          <a href="#detail-reel" class="small-link">En savoir plus &rarr;</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Voyage virtuel : casque de réalité virtuelle" loading="lazy" onerror="this.onerror=null;this.closest('.media').classList.add('media-failed');this.style.display='none';">
+        </div>
+        <div class="body">
+          <span class="tag virtuel">Virtuel</span>
+          <h3>Voyage virtuel</h3>
+          <p>Explorez des musées, des villes et des planètes depuis votre écran grâce à la réalité virtuelle et aux visites à 360&#176;.</p>
+          <a href="#detail-virtuel" class="small-link">En savoir plus &rarr;</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Voyage intellectuel : bibliothèque et livres" loading="lazy" onerror="this.onerror=null;this.closest('.media').classList.add('media-failed');this.style.display='none';">
+        </div>
+        <div class="body">
+          <span class="tag intellectuel">Intellectuel</span>
+          <h3>Voyage intellectuel</h3>
+          <p>Voyagez par la lecture, l&#39;art, l&#39;histoire et les idées sans bouger de votre chaise. L&#39;esprit est le meilleur passeport.</p>
+          <a href="#detail-intellectuel" class="small-link">En savoir plus &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="detail-reel" class="detail reveal">
+  <div class="container detail-row">
+    <div class="media" style="background-image:url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&amp;fit=crop&amp;w=1400&amp;q=80');"></div>
+    <div class="text">
+      <h2>Le voyage réel</h2>
+      <p>Le voyage réel engage tous les sens : le vent d&#39;une plage, l&#39;odeur d&#39;un marché, le bruit d&#39;une gare et les rencontres imprévues.</p>
+      <ul>
+        <li><strong>Avantage :</strong> expériences authentiques et souvenirs durables.</li>
+        <li><strong>Exemples :</strong> randonnée, voyage culturel, séjour linguistique, road-trip.</li>
+        <li><strong>Conseil :</strong> voyagez léger, respectez les habitants et l&#39;environnement.</li>
+      </ul>
+      <blockquote class="quote">« Voyager, c&#39;est sortir de sa routine pour rencontrer le monde. »</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="detail-virtuel" class="detail reverse reveal">
+  <div class="container detail-row">
+    <div class="media" style="background-image:url('https://images.unsplash.com/photo-1626379953822-baec19c3accd?auto=format&amp;fit=crop&amp;w=1400&amp;q=80');"></div>
+    <div class="text">
+      <h2>Le voyage virtuel</h2>
+      <p>La réalité virtuelle et les visites à 360&#176; permettent de marcher dans le Louvre, d&#39;explorer Tokyo ou de visiter Mars sans quitter son salon.</p>
+      <ul>
+        <li><strong>Avantage :</strong> accès immédiat, coût réduit et aucune contrainte de déplacement.</li>
+        <li><strong>Exemples :</strong> visites muséales, voyages en réalité virtuelle, explorations spatiales interactives.</li>
+        <li><strong>Conseil :</strong> alternez avec des activités hors écran pour préserver votre attention.</li>
+      </ul>
+      <blockquote class="quote">« L&#39;écran peut être une fenêtre, pas seulement un miroir. »</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="detail-intellectuel" class="detail reveal">
+  <div class="container detail-row">
+    <div class="media" style="background-image:url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&amp;fit=crop&amp;w=1400&amp;q=80');"></div>
+    <div class="text">
+      <h2>Le voyage intellectuel</h2>
+      <p>Lire un roman, étudier une civilisation ou écouter de la musique étrangère transporte l&#39;imagination bien au-delà des frontières physiques.</p>
+      <ul>
+        <li><strong>Avantage :</strong> accessible à tous, peu coûteux et riche en connaissances.</li>
+        <li><strong>Exemples :</strong> livres, documentaires, cours en ligne, apprentissage des langues.</li>
+        <li><strong>Conseil :</strong> tenez un carnet de voyage intellectuel pour noter ce qui vous marque.</li>
+      </ul>
+      <blockquote class="quote">« Un livre est un voyage qui commence à la première page. »</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="galerie" class="section reveal">
+  <div class="container">
+    <header class="section-head">
+      <span class="kicker">Galerie</span>
+      <h2>Quelques escales</h2>
+      <p>Des images pour rêver avant de choisir votre prochaine destination.</p>
+    </header>
+    <div class="filter" role="group" aria-label="Filtrer la galerie">
+      <button type="button" class="active" data-filter="all">Tous</button>
+      <button type="button" data-filter="reel">Réel</button>
+      <button type="button" data-filter="virtuel">Virtuel</button>
+      <button type="button" data-filter="intellectuel">Intellectuel</button>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <figure class="gallery-item reveal" data-category="reel">
+        <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Marrakech, Maroc" loading="lazy">
+        <figcaption>Marrakech, Maroc</figcaption>
+      </figure>
+      <figure class="gallery-item reveal" data-category="reel">
+        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Kyoto, Japon" loading="lazy">
+        <figcaption>Kyoto, Japon</figcaption>
+      </figure>
+      <figure class="gallery-item reveal" data-category="reel">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Paris, France" loading="lazy">
+        <figcaption>Paris, France</figcaption>
+      </figure>
+      <figure class="gallery-item reveal" data-category="virtuel">
+        <img src="https://images.unsplash.com/photo-1617802690992-15d93263d3a9?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Casque de réalité virtuelle" loading="lazy">
+        <figcaption>Visite virtuelle d&#39;un musée</figcaption>
+      </figure>
+      <figure class="gallery-item reveal" data-category="intellectuel">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Bibliothèque et lecture" loading="lazy">
+        <figcaption>Voyage par les livres</figcaption>
+      </figure>
+      <figure class="gallery-item reveal" data-category="reel">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Paysage islandais" loading="lazy">
+        <figcaption>Islande</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="quiz" class="section reveal">
+  <div class="container">
+    <header class="section-head">
+      <span class="kicker">Quiz</span>
+      <h2>Quel voyageur êtes-vous ?</h2>
+      <p>Répondez à trois questions rapides pour connaître votre style de voyage préféré.</p>
+    </header>
+    <div class="quiz-card">
+      <div id="quiz-form">
+        <div class="progress">
+          <div class="progress-label"><span id="q-current">1</span> / <span id="q-total">3</span></div>
+          <div class="progress-track"><div class="fill" id="q-fill"></div></div>
+        </div>
+        <h2 id="q-title">Chargement&#8230;</h2>
+        <div class="choices" id="q-choices"></div>
+        <button type="button" id="quiz-next" class="btn btn-primary disabled" disabled>Suivante</button>
+      </div>
+      <div id="quiz-result" hidden class="result reveal">
+        <h2 id="result-title">Titre</h2>
+        <p id="result-description">Description</p>
+        <button type="button" id="quiz-restart" class="btn btn-outline">Recommencer</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2026 Voyage Explorer. Projet scolaire — 3e année informatique.</p>
+    <p>Conçu avec HTML, CSS et JavaScript. Images fournies par Unsplash.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fermer l&#39;image">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+  <p id="lightbox-caption"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
